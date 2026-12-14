@@ -1,5 +1,11 @@
 # Veloci by ArcticRex — 0.3.2 beta
 
+> **Discontinued.** Veloci stopped in November 2026, and its endpoint
+> `https://veloci.arcticrex.com/mcp/veloci` no longer accepts connections.
+> This repository is kept read-only for reference. Uninstall the plugin
+> through your host's plugin manager and remove the `arcticrex` marketplace.
+> Questions: [contact@arcticrex.com](mailto:contact@arcticrex.com).
+
 Connect goals, reconcile commitments, and keep work moving with Veloci. Review goals and their tasks to plan your next steps, reconcile evidence from your notes with existing commitments, and save progress when requested.
 
 ## Try Veloci

@@ -1,5 +1,11 @@
 # Veloci by ArcticRex
 
+> **Discontinued.** Veloci stopped in November 2026, and its endpoint
+> `https://veloci.arcticrex.com/mcp/veloci` no longer accepts connections.
+> This repository is kept read-only for reference. Uninstall the plugin
+> through your host's plugin manager and remove the `arcticrex` marketplace.
+> Questions: [contact@arcticrex.com](mailto:contact@arcticrex.com).
+
 Connect your agent to your Veloci workspace: set and review goals, reconcile commitments from your notes, and keep progress tied to the work that matters. The plugin also loads the shared work-tracking instructions when a supported agentic session starts.
 
 Try “Show my goals and open commitments so we can decide what matters next,” or “Reconcile these notes with my existing commitments.” Tools depend on your workspace's available capabilities. Plan your week, connect goals to commitments, and review progress with Veloci.
